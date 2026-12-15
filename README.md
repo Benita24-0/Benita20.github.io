@@ -47,7 +47,7 @@ Federal University of Technology, Owerri (FUTO)
 ## 📫 Let's Connect
 
 - **Email:** benitachiamaka4000@gmail.com
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/benita-ndubuisi-b9966940a/)
+- **LinkedIn:** (https://www.linkedin.com/in/benita-ndubuisi-b9966940a/)
 - **GitHub:** [View my repositories](https://github.com/Benita20)
 
 ---
