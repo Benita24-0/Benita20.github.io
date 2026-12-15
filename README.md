@@ -48,7 +48,7 @@ Federal University of Technology, Owerri (FUTO)
 
 - **Email:** benitachiamaka4000@gmail.com
 - **LinkedIn:** (https://www.linkedin.com/in/benita-ndubuisi-b9966940a/)
-- **GitHub:** [View my repositories](https://github.com/Benita20)
+- **GitHub:** [View my repositories](https://github.com/Benita20.github.io/)
 
 - ## My Portfolio
 - [Visit My Portfolio] ( https://benita24-0.github.io/Benita20.github.io/)
